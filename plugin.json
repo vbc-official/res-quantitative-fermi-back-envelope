@@ -1,0 +1,17 @@
+{
+  "name": "res-quantitative-fermi-back-envelope",
+  "displayName": "Rapid Back-of-the-Envelope Fermi Estimation for Sanity Checking (Ước lượng Fermi nhanh kiểm tra tính hợp lý của số liệu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-quantitative-fermi-back-envelope",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Rapid Back-of-the-Envelope Fermi Estimation for Sanity Checking | Ước lượng Fermi nhanh kiểm tra tính hợp lý của số liệu - Thực hiện phép ước lượng bậc độ lớn Fermi nhanh gọn và minh",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-quantitative-fermi-back-envelope (Ước lượng Fermi nhanh kiểm tra tính hợp lý của số liệu) to my current task",
+    "Validate inputs and checklist for res-quantitative-fermi-back-envelope"
+  ]
+}
